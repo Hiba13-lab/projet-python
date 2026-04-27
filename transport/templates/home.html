@@ -1,0 +1,22 @@
+<h1>🚍 Transport System</h1>
+
+<h2>🚌 Buses</h2>
+<ul>
+  {% for bus in buses %}
+    <li>{{ bus.name }} - {{ bus.plate_number }}</li>
+  {% endfor %}
+</ul>
+
+<h2>🎓 Students</h2>
+<ul>
+  {% for student in students %}
+    <li>{{ student.first_name }} {{ student.last_name }}</li>
+  {% endfor %}
+</ul>
+
+<h2>🚏 Trips</h2>
+<ul>
+  {% for trip in trips %}
+    <li>{{ trip.start_location }} → {{ trip.end_location }} | {{ trip.date }}</li>
+  {% endfor %}
+</ul>
