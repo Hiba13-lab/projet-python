@@ -41,6 +41,8 @@ INSTALLED_APPS = [
 
     'transport',   
     'accounts',
+    'payments',
+     
 ]
 
 MIDDLEWARE = [
